@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Miru Chit Funds - Your Partner in Prosperity | Tamil Nadu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "brand-blue": "#1e3a8a",
+              "brand-green": "#22c55e",
+              "brand-dark": "#1e293b",
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+        html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 40px; /* Adjust based on your header height */
+}
+      .gradient-bg {
+        background: linear-gradient(
+          135deg,
+          #1e3a8a 0%,
+          #3b82f6 50%,
+          #22c55e 100%
+        );
+      }
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+      .hover-scale {
+        transition: transform 0.3s ease;
+      }
+      .hover-scale:hover {
+        transform: scale(1.05);
+      }
+      .animate-float {
+        animation: float 3s ease-in-out infinite;
+      }
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50">
+    <!-- Header -->
+  <header class="bg-white shadow-lg fixed w-full top-0 z-50">
+  <nav class="container mx-auto px-6 py-4">
+    <div class="flex justify-between items-center">
+      <!-- Logo & Name -->
+      <div class="flex items-center space-x-3">
+        <div class="w-12 h-12 bg-gradient-to-r from-brand-blue to-brand-green rounded-full flex items-center justify-center overflow-hidden">
+          <img src="logo2.jpeg" alt="Logo" class="w-13 h-13 object-contain" />
+        </div>
+        <div>
+          <h1 class="text-2xl font-bold text-brand-dark">MIRU CHIT FUNDS</h1>
+          <p class="text-sm text-gray-600">Your Partner in Prosperity</p>
+        </div>
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex space-x-8">
+        <a href="#home" class="text-brand-dark hover:text-brand-green transition duration-300">Home</a>
+        <a href="#about" class="text-brand-dark hover:text-brand-green transition duration-300">About</a>
+        <a href="#services" class="text-brand-dark hover:text-brand-green transition duration-300">Services</a>
+        <a href="#contact" class="text-brand-dark hover:text-brand-green transition duration-300">Contact</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="menu-btn" class="md:hidden text-brand-dark focus:outline-none">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- Left-Side Mobile Menu -->
+<div id="mobile-menu" class="fixed top-0 right-0 w-full h-full bg-white shadow-2xl transform -translate-x-full transition-transform duration-300 ease-in-out z-50">
+  <div class="flex justify-between items-center px-6 py-4 border-b">
+    <h2 class="text-xl font-bold text-brand-dark">Menu</h2>
+    <button id="close-menu" class="text-brand-dark text-2xl focus:outline-none">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+
+  <!-- Sidebar Links -->
+  <div class="flex flex-col space-y-4 px-6 mt-6">
+    <a href="#home" class="text-lg text-brand-dark hover:text-brand-green transition">Home</a>
+    <a href="#about" class="text-lg text-brand-dark hover:text-brand-green transition">About</a>
+    <a href="#services" class="text-lg text-brand-dark hover:text-brand-green transition">Services</a>
+    <a href="#contact" class="text-lg text-brand-dark hover:text-brand-green transition">Contact</a>
+  </div>
+</div>
+
+<!-- Overlay -->
+<div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 hidden z-40"></div>
+
+
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 mt-12 pb-20 gradient-bg text-white">
+      <div class="container mx-auto px-6">
+        <div class="flex flex-col lg:flex-row items-center">
+          <div class="lg:w-1/2 mb-12 lg:mb-0">
+            <h2 class="text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+              Build Your
+              <span class="text-brand-green">Financial Future</span> Today
+            </h2>
+            <p class="text-xl mb-8 opacity-90">
+              Join thousands of satisfied members across Tamil Nadu in our
+              trusted chit fund schemes. Your prosperity is our commitment.
+            </p>
+            <div
+              class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4"
+            >
+              <!-- <button class="bg-brand-green hover:bg-green-600 text-white font-bold py-4 px-8 rounded-full transition duration-300 transform hover:scale-105">
+                            <i class="fas fa-rocket mr-2"></i>Start Your Journey
+                        </button>
+                        <button class="bg-transparent border-2 border-white hover:bg-white hover:text-brand-blue text-white font-bold py-4 px-8 rounded-full transition duration-300">
+                            <i class="fas fa-play mr-2"></i>Learn More
+                        </button> -->
+            </div>
+          </div>
+          <div class="lg:w-1/2 flex justify-center">
+            <div class="animate-float">
+              <div
+                class="w-80 h-80 bg-white bg-opacity-20 rounded-full flex items-center justify-center backdrop-blur-sm"
+              >
+                <i class="fas fa-coins text-8xl text-brand-green"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="text-center">
+            <div class="text-4xl font-bold text-brand-blue mb-2">50+</div>
+            <p class="text-gray-600">Years of Trust</p>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl font-bold text-brand-green mb-2">10,000+</div>
+            <p class="text-gray-600">Happy Members</p>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl font-bold text-brand-blue mb-2">₹500Cr+</div>
+            <p class="text-gray-600">Funds Managed</p>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl font-bold text-brand-green mb-2">100%</div>
+            <p class="text-gray-600">Transparency</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-100">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h3 class="text-4xl font-bold text-brand-dark mb-4">
+            About Miru Chit Funds
+          </h3>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Established in Tamil Nadu, we've been serving the financial needs of
+            our community with integrity, transparency, and unwavering
+            commitment to your prosperity.
+          </p>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <h4 class="text-2xl font-bold text-brand-dark mb-6">Our Mission</h4>
+            <p class="text-gray-700 mb-6">
+              To empower individuals and families across Tamil Nadu by providing
+              accessible, transparent, and profitable chit fund services that
+              foster financial growth and security.
+            </p>
+            <div class="space-y-4">
+              <div class="flex items-center">
+                <i
+                  class="fas fa-check-circle text-brand-green text-xl mr-3"
+                ></i>
+                <span>RBI Compliant Operations</span>
+              </div>
+              <div class="flex items-center">
+                <i
+                  class="fas fa-check-circle text-brand-green text-xl mr-3"
+                ></i>
+                <span>Transparent Auction Process</span>
+              </div>
+              <div class="flex items-center">
+                <i
+                  class="fas fa-check-circle text-brand-green text-xl mr-3"
+                ></i>
+                <span>Competitive Returns</span>
+              </div>
+              <div class="flex items-center">
+                <i
+                  class="fas fa-check-circle text-brand-green text-xl mr-3"
+                ></i>
+                <span>Expert Financial Guidance</span>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white p-8 rounded-2xl shadow-xl">
+            <h4 class="text-2xl font-bold text-brand-dark mb-6">
+              Why Choose Us?
+            </h4>
+            <div class="space-y-6">
+              <div class="flex items-start">
+                <div class="bg-brand-blue text-white rounded-full p-3 mr-4">
+                  <i class="fas fa-shield-alt"></i>
+                </div>
+                <div>
+                  <h5 class="font-bold text-brand-dark mb-2">
+                    Secure & Regulated
+                  </h5>
+                  <p class="text-gray-600">
+                    All operations comply with RBI guidelines and state
+                    regulations.
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="bg-brand-green text-white rounded-full p-3 mr-4">
+                  <i class="fas fa-users"></i>
+                </div>
+                <div>
+                  <h5 class="font-bold text-brand-dark mb-2">
+                    Community Focused
+                  </h5>
+                  <p class="text-gray-600">
+                    Deep roots in Tamil Nadu with local understanding and
+                    support.
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start">
+                <div class="bg-brand-blue text-white rounded-full p-3 mr-4">
+                  <i class="fas fa-chart-line"></i>
+                </div>
+                <div>
+                  <h5 class="font-bold text-brand-dark mb-2">Proven Returns</h5>
+                  <p class="text-gray-600">
+                    Consistent track record of delivering promised returns to
+                    members.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h3 class="text-4xl font-bold text-brand-dark mb-4">
+            Our Chit Fund Schemes
+          </h3>
+          <p class="text-xl text-gray-600">
+            Flexible plans designed to meet your diverse financial goals and
+            requirements.
+          </p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-2xl hover-scale"
+          >
+            <div class="text-center mb-6">
+              <div
+                class="bg-brand-blue text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4"
+              >
+                <i class="fas fa-piggy-bank text-2xl"></i>
+              </div>
+              <h4 class="text-2xl font-bold text-brand-dark">Monthly Scheme</h4>
+            </div>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-center">
+                <i class="fas fa-check text-brand-green mr-2"></i>₹5,000 -
+                ₹50,000
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-brand-green mr-2"></i>20-50 Members
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-brand-green mr-2"></i>Monthly
+                Auctions
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-brand-green mr-2"></i>Flexible Terms
+              </li>
+            </ul>
+            <button
+              class="w-full bg-brand-blue hover:bg-blue-800 text-white font-bold py-3 px-6 rounded-full transition duration-300"
+            >
+              Learn More
+            </button>
+          </div>
+
+          <div
+            class="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-2xl hover-scale transform scale-105"
+          >
+            <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+              <span
+                class="bg-brand-green text-white px-4 py-2 rounded-full text-sm font-bold"
+                >POPULAR</span
+              >
+            </div>
+            <div class="text-center mb-6">
+              <div
+                class="bg-brand-green text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4"
+              >
+                <i class="fas fa-star text-2xl"></i>
+              </div>
+              <h4 class="text-2xl font-bold text-brand-dark">Premium Scheme</h4>
+            </div>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-center">
+                <i class="fas fa-check text-brand-green mr-2"></i>₹1,00,000 -
+                ₹5,00,000
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-brand-green mr-2"></i>25-40 Members
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-brand-green mr-2"></i>Higher Returns
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-brand-green mr-2"></i>Priority
+                Support
+              </li>
+            </ul>
+            <button
+              class="w-full bg-brand-green hover:bg-green-600 text-white font-bold py-3 px-6 rounded-full transition duration-300"
+            >
+              Get Started
+            </button>
+          </div>
+
+          <div
+            class="bg-gradient-to-br from-purple-50 to-purple-100 p-8 rounded-2xl hover-scale"
+          >
+            <div class="text-center mb-6">
+              <div
+                class="bg-purple-600 text-white rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4"
+              >
+                <i class="fas fa-gem text-2xl"></i>
+              </div>
+              <h4 class="text-2xl font-bold text-brand-dark">Gold Scheme</h4>
+            </div>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-center">
+                <i class="fas fa-check text-brand-green mr-2"></i>₹10,00,000+
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-brand-green mr-2"></i>Exclusive
+                Members
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-brand-green mr-2"></i>Maximum
+                Returns
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-check text-brand-green mr-2"></i>VIP Treatment
+              </li>
+            </ul>
+            <button
+              class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-6 rounded-full transition duration-300"
+            >
+              Contact Us
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gray-100">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h3 class="text-4xl font-bold text-brand-dark mb-4">
+            What Our Members Say
+          </h3>
+          <p class="text-xl text-gray-600">
+            Hear from our satisfied members across Tamil Nadu
+          </p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="flex items-center mb-4">
+              <div
+                class="w-12 h-12 bg-brand-blue rounded-full flex items-center justify-center text-white font-bold"
+              >
+                R
+              </div>
+              <div class="ml-4">
+                <h5 class="font-bold">Ravi Kumar</h5>
+                <p class="text-gray-600">Chennai</p>
+              </div>
+            </div>
+            <p class="text-gray-700 italic">
+              "Miru Chit Funds helped me build my dream home. Their transparent
+              process and timely payouts make them the best in Tamil Nadu."
+            </p>
+            <div class="flex text-yellow-400 mt-4">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+            </div>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="flex items-center mb-4">
+              <div
+                class="w-12 h-12 bg-brand-green rounded-full flex items-center justify-center text-white font-bold"
+              >
+                P
+              </div>
+              <div class="ml-4">
+                <h5 class="font-bold">Priya Devi</h5>
+                <p class="text-gray-600">Coimbatore</p>
+              </div>
+            </div>
+            <p class="text-gray-700 italic">
+              "Five years with Miru Chit Funds and I've never been disappointed.
+              Professional service and excellent returns every time."
+            </p>
+            <div class="flex text-yellow-400 mt-4">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+            </div>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-lg">
+            <div class="flex items-center mb-4">
+              <div
+                class="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold"
+              >
+                S
+              </div>
+              <div class="ml-4">
+                <h5 class="font-bold">Suresh Babu</h5>
+                <p class="text-gray-600">Madurai</p>
+              </div>
+            </div>
+            <p class="text-gray-700 italic">
+              "Started my business with funds from Miru Chit. Their support and
+              guidance made my entrepreneurial dream a reality."
+            </p>
+            <div class="flex text-yellow-400 mt-4">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i><i class="fas fa-star"></i
+              ><i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 gradient-bg text-white">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16">
+          <h3 class="text-4xl font-bold mb-4">Get In Touch</h3>
+          <p class="text-xl opacity-90">
+            Ready to start your financial journey with us?
+          </p>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-12">
+          <div>
+            <h4 class="text-2xl font-bold mb-6">Contact Information</h4>
+            <div class="space-y-6">
+              <div class="flex items-center">
+                <i
+                  class="fas fa-map-marker-alt text-brand-green text-xl mr-4"
+                ></i>
+                <div>
+                  <h5 class="font-bold">Head Office</h5>
+                  <p class="opacity-90">
+                    123 Anna Salai, Chennai - 600002, Tamil Nadu
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-phone text-brand-green text-xl mr-4"></i>
+                <div>
+                  <h5 class="font-bold">Phone</h5>
+                  <p class="opacity-90">+91 44 2345 6789</p>
+                </div>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-envelope text-brand-green text-xl mr-4"></i>
+                <div>
+                  <h5 class="font-bold">Email</h5>
+                  <p class="opacity-90">info@miruchitfunds.com</p>
+                </div>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-clock text-brand-green text-xl mr-4"></i>
+                <div>
+                  <h5 class="font-bold">Office Hours</h5>
+                  <p class="opacity-90">Mon - Sat: 9:00 AM - 6:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-2xl p-8">
+            <h4 class="text-2xl font-bold mb-6">Send us a Message</h4>
+            <form class="space-y-6">
+              <div class="grid md:grid-cols-2 gap-6">
+                <input
+                  type="text"
+                  placeholder="Your Name"
+                  class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-green"
+                />
+                <input
+                  type="email"
+                  placeholder="Your Email"
+                  class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-green"
+                />
+              </div>
+              <input
+                type="text"
+                placeholder="Subject"
+                class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-green"
+              />
+              <textarea
+                rows="4"
+                placeholder="Your Message"
+                class="w-full px-4 py-3 rounded-lg bg-white bg-opacity-20 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-green"
+              ></textarea>
+              <button
+                type="submit"
+                class="w-full bg-brand-green hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition duration-300"
+              >
+                <i class="fas fa-paper-plane mr-2"></i>Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white py-12">
+      <div class="container mx-auto px-6">
+        <div class="grid lg:grid-cols-4 gap-8">
+          <div>
+            <div class="flex items-center space-x-3 mb-6">
+              <div
+                class="w-12 h-12 bg-gradient-to-r from-brand-blue to-brand-green rounded-full flex items-center justify-center"
+              >
+                <i class="fas fa-handshake text-white text-xl"></i>
+              </div>
+              <div>
+                <h1 class="text-xl font-bold">MIRU CHIT FUNDS</h1>
+                <p class="text-sm opacity-75">Your Partner in Prosperity</p>
+              </div>
+            </div>
+            <p class="text-gray-300 mb-4">
+              Building financial futures across Tamil Nadu with trust,
+              transparency, and commitment to excellence.
+            </p>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="bg-brand-blue hover:bg-blue-700 p-3 rounded-full transition duration-300"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-brand-blue hover:bg-blue-700 p-3 rounded-full transition duration-300"
+              >
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-brand-blue hover:bg-blue-700 p-3 rounded-full transition duration-300"
+              >
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a
+                href="#"
+                class="bg-brand-blue hover:bg-blue-700 p-3 rounded-full transition duration-300"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold mb-6">Quick Links</h4>
+            <ul class="space-y-3">
+              <li>
+                <a
+                  href="#home"
+                  class="text-gray-300 hover:text-brand-green transition duration-300"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#about"
+                  class="text-gray-300 hover:text-brand-green transition duration-300"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  class="text-gray-300 hover:text-brand-green transition duration-300"
+                  >Our Schemes</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#contact"
+                  class="text-gray-300 hover:text-brand-green transition duration-300"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold mb-6">Services</h4>
+            <ul class="space-y-3">
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-brand-green transition duration-300"
+                  >Monthly Schemes</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-brand-green transition duration-300"
+                  >Premium Plans</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-brand-green transition duration-300"
+                  >Gold Schemes</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-brand-green transition duration-300"
+                  >Financial Advisory</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-lg font-bold mb-6">Branch Locations</h4>
+            <ul class="space-y-3 text-gray-300">
+              <li>
+                <i class="fas fa-map-marker-alt text-brand-green mr-2"></i
+                >Chennai
+              </li>
+              <li>
+                <i class="fas fa-map-marker-alt text-brand-green mr-2"></i
+                >Coimbatore
+              </li>
+              <li>
+                <i class="fas fa-map-marker-alt text-brand-green mr-2"></i
+                >Madurai
+              </li>
+              <li>
+                <i class="fas fa-map-marker-alt text-brand-green mr-2"></i
+                >Trichy
+              </li>
+              <li>
+                <i class="fas fa-map-marker-alt text-brand-green mr-2"></i>Salem
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+          <p class="text-gray-400">
+            &copy; 2024 Miru Chit Funds. All rights reserved. | Regulated by RBI
+            | Licensed in Tamil Nadu
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+   const menuBtn = document.getElementById("menu-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+  const closeMenu = document.getElementById("close-menu");
+  const overlay = document.getElementById("overlay");
+
+  // Open menu
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.remove("-translate-x-full");
+    overlay.classList.remove("hidden");
+  });
+
+  // Close menu
+  closeMenu.addEventListener("click", closeSidebar);
+  overlay.addEventListener("click", closeSidebar);
+
+  // Close when clicking links
+  document.querySelectorAll("#mobile-menu a").forEach(link => {
+    link.addEventListener("click", closeSidebar);
+  });
+
+  function closeSidebar() {
+    mobileMenu.classList.add("-translate-x-full");
+    overlay.classList.add("hidden");
+  }
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          }
+        });
+      });
+
+      // Add animation on scroll
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -30px 0px",
+      };
+
+      const observer = new IntersectionObserver(function (entries) {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+          }
+        });
+      }, observerOptions);
+
+      // Observe elements for animation
+      document.querySelectorAll(".hover-scale").forEach((el) => {
+        el.style.opacity = "0";
+        el.style.transform = "translateY(30px)";
+        el.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+        observer.observe(el);
+      });
+
+      // Contact form handling
+      document.querySelector("form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        alert("Thank you for your message! We will get back to you soon.");
+      });
+    </script>
+  </body>
+</html>
